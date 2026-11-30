@@ -1,12 +1,82 @@
 [
   {
-    "title": "Founder Associate",
+    "title": "Performance Marketing Manager",
     "company": "clera",
+    "location": "Berlin",
+    "published": "2026-11-30T17:13:37.067000+00:00",
+    "url": "https://jobs.ashbyhq.com/Clera/e13292fe-dc67-4e4c-bb79-de53de4cf7ec",
+    "work_style": "Office",
+    "german_required": "German required",
+    "compensation": "€50K – €70K"
+  },
+  {
+    "title": "Growth Consultant",
+    "company": "clera",
+    "location": "Berlin",
+    "published": "2026-11-30T17:12:40.050000+00:00",
+    "url": "https://jobs.ashbyhq.com/Clera/2729e733-c66e-4b9e-af6c-d99cb255fe03",
+    "work_style": "Office",
+    "german_required": "German required",
+    "compensation": "€50K – €70K"
+  },
+  {
+    "title": "Senior Product Manager — Internal Admin & Tooling (m/f/d)",
+    "company": "egym",
     "location": "Munich",
-    "published": "2026-11-28T17:15:02.234000+00:00",
-    "url": "https://jobs.ashbyhq.com/Clera/c6e13236-60ae-4dde-beda-6cca230a6ced",
+    "published": "2026-11-30T14:45:19.532000+00:00",
+    "url": "https://jobs.ashbyhq.com/egym/fe669a32-d45f-4eac-93ce-947244573d6b",
+    "work_style": "Hybrid",
+    "german_required": null,
+    "compensation": "€80K – €95K"
+  },
+  {
+    "title": "Climate Strategy & Solutions Consultant (f/d/m)",
+    "company": "ceezer",
+    "location": "Berlin",
+    "published": "2026-11-30T14:04:14.063000+00:00",
+    "url": "https://jobs.ashbyhq.com/ceezer/c6d88eba-ed56-4d9b-838e-1b634da5144f",
+    "work_style": "Hybrid",
+    "german_required": "German required",
+    "compensation": ""
+  },
+  {
+    "title": "Category Marketing Manager (all genders)",
+    "company": "sunday-natural",
+    "location": "Berlin",
+    "published": "2026-11-30T13:55:19.383000+00:00",
+    "url": "https://jobs.ashbyhq.com/sunday-natural/bfc16d8d-1597-46f2-a904-542cf358c752",
     "work_style": "Office",
     "german_required": null,
     "compensation": ""
+  },
+  {
+    "title": "Team Lead Technical Support - Product (x/f/m)",
+    "company": "doctolib",
+    "location": "Berlin",
+    "published": "2026-11-30T12:40:17.366000+00:00",
+    "url": "https://jobs.ashbyhq.com/doctolib/a6ec4f08-780c-4515-b27c-c3181ad9f23b",
+    "work_style": "Hybrid",
+    "german_required": "German required (ad is in German)",
+    "compensation": ""
+  },
+  {
+    "title": "Payment Operations Junior Specialist (m/f/d)",
+    "company": "billie",
+    "location": "Berlin",
+    "published": "2026-11-30T10:22:28.064000+00:00",
+    "url": "https://jobs.ashbyhq.com/billie/6ddb7af4-8c74-4c7b-b467-8e2e440371e5",
+    "work_style": "Hybrid",
+    "german_required": null,
+    "compensation": ""
+  },
+  {
+    "title": "Sales Development Representative / Business Development Representative",
+    "company": "clera",
+    "location": "Berlin",
+    "published": "2026-11-29T17:06:33.395000+00:00",
+    "url": "https://jobs.ashbyhq.com/Clera/9f0da39b-41c8-42eb-aeac-738c97806f58",
+    "work_style": "Office",
+    "german_required": "German required",
+    "compensation": "€75K – €85K"
   }
 ]
