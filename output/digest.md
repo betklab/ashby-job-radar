@@ -1,60 +1,60 @@
-# Ashby Job Radar — Wed 09 Dec 2026
+# Ashby Job Radar — Thu 10 Dec 2026
 
-15 roles posted since the last email · newest first · 771 companies checked
+15 roles posted since the last email · newest first · 769 companies checked
 
-### [Growth](https://jobs.ashbyhq.com/limetax/aad6b8d5-ae8d-45de-9998-f63a278e4c8c) — Limetax
-📍 Berlin · Office · 💶 Salary not listed · posted 09 Dec
+### [Control Tower Lead – Fulfilment Operations & Workforce Flow (m/f/d)](https://jobs.ashbyhq.com/rohlik/0538bd02-6dda-43f9-b09b-4ef57fa30702) — Rohlik
+📍 Munich · Office · 💶 Salary not listed · posted 10 Dec
 
-### [Business Development Representative ](https://jobs.ashbyhq.com/mercura/a58ab2d3-c0bf-4086-8c4c-47c7f548e3b0) — Mercura
-📍 Munich · Office · 💶 Salary not listed · posted 09 Dec
+### [Founders Associate, Customer Growth](https://jobs.ashbyhq.com/Clera/316858cc-3c06-429a-940a-56b33d08f592) — Clera
+📍 Munich · Office · 💶 €48K – €65K · posted 10 Dec
 🇩🇪 German required
 
-### [Founder’s Associate / Chief of Staff – CTO Office (all genders) ](https://jobs.ashbyhq.com/lio/4ed0695c-9b61-4dba-86c7-e982cc5cf792) — Lio
-📍 Munich · Office · 💶 Salary not listed · posted 09 Dec
+### [Growth Development Representative](https://jobs.ashbyhq.com/Clera/c8f94c53-dbc9-46b6-9dab-720b5d3a16f8) — Clera
+📍 Berlin · Office · 💶 Salary not listed · posted 10 Dec
 
-### [Trade Marketing Manager (w/m/d) – Elternzeitvertretung (7 Monate befristet)](https://jobs.ashbyhq.com/koro/785ff8d0-614b-489d-be19-0a2f7522b22b) — Koro
-📍 Berlin · Hybrid · 💶 Salary not listed · posted 09 Dec
-🇩🇪 German required (ad is in German)
-
-### [Product Implementation Specialist (m/f/d)](https://jobs.ashbyhq.com/voyfai/8edc2ffc-089c-441c-a8dc-7abe8d8a6242) — Voyfai
-📍 Berlin · Hybrid · 💶 Salary not listed · posted 09 Dec
-
-### [B2B Business Development Manager, DACH](https://jobs.ashbyhq.com/rohlik/abc259c2-ee94-455f-b3dd-b304a9589a18) — Rohlik
-📍 Munich · Hybrid · 💶 Salary not listed · posted 09 Dec
+### [Marketing Lead, Communications, Brand & Organic Growth](https://jobs.ashbyhq.com/Clera/a0ea7e90-88b8-4837-8217-ce51b5114ef2) — Clera
+📍 Munich · Office · 💶 Salary not listed · posted 10 Dec
 🇩🇪 German required
 
-### [B2B Performance Marketing Manager (m/f/d)](https://jobs.ashbyhq.com/statista/9d7860f9-1de7-4d18-9b5f-cebca8d02eeb) — Statista
-📍 Berlin / Hamburg · Hybrid · 💶 Salary not listed · posted 09 Dec
-
-### [Revenue Operations Specialist](https://jobs.ashbyhq.com/peec/c9dd8a22-4120-4bf6-bacc-0d88fe6e152b) — Peec
-📍 Berlin · Office · 💶 €60K – €90K • Offers Equity • Offers Bonus · posted 09 Dec
-
-### [Chief of Staff & Venture Development - Field & Partner Sales (m/w/d)](https://jobs.ashbyhq.com/enpal/1612aad0-6a24-447a-9acd-11591058e5ad) — Enpal
-📍 Berlin · Office · 💶 Salary not listed · posted 09 Dec
-🇩🇪 German required (ad is in German)
-
-### [Paid Social & Growth Development Manager:in (w/m/d) ](https://jobs.ashbyhq.com/enpal/f2bf38ca-6199-416e-9f9b-653ea6c9353d) — Enpal
-📍 Berlin · Not stated · 💶 Salary not listed · posted 09 Dec
-🇩🇪 German required (ad is in German)
-
-### [SEA Marketing Manager:in (w/m/d) ](https://jobs.ashbyhq.com/enpal/4cd96979-87fd-4975-9c5c-5ec66be2cba1) — Enpal
-📍 Berlin · Not stated · 💶 Salary not listed · posted 09 Dec
-🇩🇪 German required (ad is in German)
-
-### [Growth Marketing Manager:in (w/m/d) ](https://jobs.ashbyhq.com/enpal/322e46c5-7cda-4ff5-953b-d37aac15e65f) — Enpal
-📍 Berlin · Not stated · 💶 Salary not listed · posted 09 Dec
-🇩🇪 German required (ad is in German)
-
-### [Performance Marketing Manager:in (w/m/d) ](https://jobs.ashbyhq.com/enpal/5e1f8820-596b-4548-837e-29a5ebcd5dca) — Enpal
-📍 Berlin · Not stated · 💶 Salary not listed · posted 09 Dec
-🇩🇪 German required (ad is in German)
-
-### [Business Development Representative, SMB (German-speaking)](https://jobs.ashbyhq.com/Clera/61927a67-540d-4768-8996-66e1dcb26fd2) — Clera
-📍 Munich · Office · 💶 Salary not listed · posted 08 Dec
+### [Growths & Partnerships](https://jobs.ashbyhq.com/rematiq-gmbh/7ac247c9-8413-4642-9eef-a6e62269bfdc) — Rematiq Gmbh
+📍 Berlin · Office · 💶 Salary not listed · posted 10 Dec
 🇩🇪 German required
 
-### [Business Development Representative, Mid-Market (German-Speaking)](https://jobs.ashbyhq.com/Clera/b805b913-dd70-499d-812e-348a14f8ba2d) — Clera
-📍 Munich · Office · 💶 €65K – €85K · posted 08 Dec
+### [Talent Acquisition Manager, Sales & Marketing](https://jobs.ashbyhq.com/rematiq-gmbh/68d340c8-f156-4dea-830e-1068678c8cba) — Rematiq Gmbh
+📍 Berlin · Office · 💶 Salary not listed · posted 10 Dec
+
+### [Product Marketing Manager (m/f/d)](https://jobs.ashbyhq.com/dataguard/187e722e-0ad3-4b94-afc4-1796262e4ec9) — Dataguard
+📍 Berlin / Munich · Hybrid · 💶 Salary not listed · posted 10 Dec
+🇩🇪 German required
+
+### [Associate Portfolio Operations (m/w/d)](https://jobs.ashbyhq.com/Vogel/a44dec39-66c4-42b0-a1a2-0154530da530) — Vogel
+📍 Munich · Office · 💶 Salary not listed · posted 10 Dec
+🇩🇪 German required (ad is in German)
+
+### [Enterprise Business Development Representative](https://jobs.ashbyhq.com/rematiq-gmbh/c4b4de5c-28e8-469a-8242-3d0e314980c2) — Rematiq Gmbh
+📍 Berlin · Office · 💶 Salary not listed · posted 10 Dec
+🇩🇪 German required
+
+### [Events & Field Marketing Manager](https://jobs.ashbyhq.com/rematiq-gmbh/81c3b9d2-1249-4024-8767-e8252fc2a29d) — Rematiq Gmbh
+📍 Berlin · Office · 💶 Salary not listed · posted 10 Dec
+
+### [Lead Portfolio Operations (m/w/d)](https://jobs.ashbyhq.com/Vogel/304ef191-291c-4f92-a509-a9374664befb) — Vogel
+📍 Munich · Office · 💶 Salary not listed · posted 10 Dec
+🇩🇪 German required (ad is in German)
+
+### [Brand & Content Associate (m/w/d)](https://jobs.ashbyhq.com/Vogel/c2e3b101-0d11-4a96-85db-bb529ecc4a9e) — Vogel
+📍 Munich · Office · 💶 Salary not listed · posted 10 Dec
+🇩🇪 German required (ad is in German)
+
+### [Business Development Associate (m/w/d)](https://jobs.ashbyhq.com/Vogel/7264a84b-bf9c-4a5d-8232-fae0eec3214e) — Vogel
+📍 Munich · Office · 💶 €50K – €100K • €10K – €20K Bonus · posted 10 Dec
+🇩🇪 German required (ad is in German)
+
+### [Content Marketing Manager](https://jobs.ashbyhq.com/rematiq-gmbh/2452bfdc-9151-4c8b-bf13-6d38269cd508) — Rematiq Gmbh
+📍 Berlin · Office · 💶 Salary not listed · posted 10 Dec
+
+### [Head of Technical Fleet Operations - DACH](https://jobs.ashbyhq.com/roadsurfer.com/9639203e-2898-43bd-938f-3101da1bf737) — Roadsurfer.Com
+📍 Berlin / Munich / Hamburg / Frankfurt / Cologne / Bonn · Remote · 💶 Salary not listed · posted 10 Dec
 🇩🇪 German required
 
 ---
