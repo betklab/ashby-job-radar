@@ -7,11 +7,38 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 from pathlib import Path
 import sys
+import time
 from urllib.parse import unquote
 
 import build
 import sources
 from prepare import fingerprint, read_object, write_json
+
+# Greenhouse answers bursts with HTTP 429, so boards that hit it get a slower second
+# and third try after these pauses (seconds), two at a time.
+RATE_LIMIT_PAUSES = (60, 120)
+RATE_LIMIT_WORKERS = 2
+
+
+def scan(keys, cfg, workers):
+    """{key: (jobs, error)} for every board, read `workers` at a time."""
+    with ThreadPoolExecutor(max_workers=workers) as pool:
+        return {key: (jobs, error) for key, jobs, error
+                in pool.map(lambda k: build.radar.fetch_board(k, cfg), keys)}
+
+
+def scan_with_retries(keys, cfg, source):
+    workers = cfg.get("greenhouse_workers", 6) if source == "greenhouse" else cfg.get("workers", 16)
+    results = scan(keys, cfg, workers)
+    for pause in RATE_LIMIT_PAUSES:
+        limited = [k for k, (_, error) in results.items() if error == "HTTP 429"]
+        if not limited:
+            break
+        print(f"[{source}] {len(limited)} boards rate-limited (HTTP 429); trying again in {pause}s",
+              file=sys.stderr)
+        time.sleep(pause)
+        results.update(scan(limited, cfg, RATE_LIMIT_WORKERS))
+    return results
 
 
 def main(argv=None):
@@ -49,14 +76,13 @@ def main(argv=None):
         except Exception as e:
             failures["workable search"] = f"{type(e).__name__}: {e}"
     else:
-        with ThreadPoolExecutor(max_workers=cfg.get("workers", 16)) as pool:
-            for key, jobs, error in pool.map(lambda k: build.radar.fetch_board(k, cfg), keys):
-                if jobs is not None:
-                    boards[key] = jobs
-                elif error == "HTTP 404":
-                    missing.append(key)
-                else:
-                    failures[key] = error
+        for key, (jobs, error) in scan_with_retries(keys, cfg, args.source).items():
+            if jobs is not None:
+                boards[key] = jobs
+            elif error == "HTTP 404":
+                missing.append(key)
+            else:
+                failures[key] = error
     roles = build.open_roles(boards, cfg)
     ok = (scan_ok if args.source == "workable" else bool(boards) and len(failures) <= len(keys) // 20)
     report = {"provider": args.source, "generated_at": started, "boards_requested": len(keys),

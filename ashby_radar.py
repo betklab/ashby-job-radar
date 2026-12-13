@@ -402,7 +402,9 @@ def fetch_board(slug: str, cfg: dict | None = None) -> tuple[str, list[dict] | N
         if sources.provider(slug) == "workable":
             raise ValueError("Workable is collected through its Germany search, not per company")
         if sources.provider(slug) == "greenhouse":
-            return slug, sources.fetch_greenhouse(slug, request, candidate if cfg else None), None
+            # three tries: Greenhouse rate-limits bursts, and download() waits between tries
+            gh_request = lambda url, **kw: request(url, tries=3, **kw)
+            return slug, sources.fetch_greenhouse(slug, gh_request, candidate if cfg else None), None
         data = json.loads(download(API.format(slug=urllib.parse.quote(slug)), timeout=30, tries=2))
         return slug, data.get("jobs", []), None
     except urllib.error.HTTPError as e:

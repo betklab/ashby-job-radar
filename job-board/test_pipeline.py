@@ -209,6 +209,38 @@ class Pipeline(unittest.TestCase):
         data = json.loads((self.root/"out/collection.json").read_text())
         self.assertEqual(data["report"]["boards_failed"], 1)
 
+    def test_rate_limited_boards_are_retried_slowly(self):
+        self.cfg["board_sources"] = ["ashby", "greenhouse"]
+        write_json(self.inputs/"config.json", self.cfg)
+        keys = [f"greenhouse:company{i}" for i in range(20)]
+        write_json(self.inputs/"boards.json", {"keys": keys})
+        calls = {}
+        def fetch(key, cfg):
+            calls[key] = calls.get(key, 0) + 1
+            limited = key in keys[:5] and calls[key] == 1      # a burst: 25% fail first time
+            return (key, None, "HTTP 429") if limited else (key, [], None)
+        with patch.object(build.radar, "fetch_board", side_effect=fetch), \
+                patch.object(collect.time, "sleep") as sleep:
+            self.assertEqual(collect.main(["--inputs", str(self.inputs), "--source", "greenhouse",
+                                           "--out", str(self.root/"out")]), 0)
+        self.assertEqual(sleep.call_count, 1)
+        self.assertEqual(sum(calls.values()), 25)
+        data = json.loads((self.root/"out/collection.json").read_text())
+        self.assertEqual((data["report"]["boards_ok"], data["report"]["boards_failed"]), (20, 0))
+
+    def test_boards_still_limited_after_retries_count_as_failures(self):
+        self.cfg["board_sources"] = ["ashby", "greenhouse"]
+        write_json(self.inputs/"config.json", self.cfg)
+        write_json(self.inputs/"boards.json", {"keys": [f"greenhouse:company{i}" for i in range(20)]})
+        fetch = lambda key, cfg: (key, None, "HTTP 429") if key.endswith("company0") else (key, [], None)
+        with patch.object(build.radar, "fetch_board", side_effect=fetch), \
+                patch.object(collect.time, "sleep") as sleep:
+            self.assertEqual(collect.main(["--inputs", str(self.inputs), "--source", "greenhouse",
+                                           "--out", str(self.root/"out")]), 0)
+        self.assertEqual(sleep.call_count, len(collect.RATE_LIMIT_PAUSES))
+        data = json.loads((self.root/"out/collection.json").read_text())
+        self.assertEqual(data["report"]["failures"], {"greenhouse:company0": "HTTP 429"})
+
 
 if __name__ == "__main__":
     unittest.main()
