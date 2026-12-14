@@ -1,11 +1,81 @@
 [
   {
-    "title": "Founder Associate",
+    "title": "Growth Manager",
+    "company": "clera",
+    "location": "Berlin",
+    "published": "2026-12-14T21:14:57.089000+00:00",
+    "url": "https://jobs.ashbyhq.com/Clera/17e409ad-4e82-467f-b338-9e6b3d9ac50e",
+    "work_style": "Office",
+    "german_required": "German required",
+    "compensation": "€50K – €70K"
+  },
+  {
+    "title": "Senior Product Manager, Cloud, AI & Strategic Partnerships",
+    "company": "litmus",
+    "location": "Munich",
+    "published": "2026-12-14T19:20:26.789000+00:00",
+    "url": "https://jobs.ashbyhq.com/litmus/5dd5a528-7c2c-49eb-8096-1bf1ce1ebd85",
+    "work_style": "Hybrid",
+    "german_required": null,
+    "compensation": "$150K – $190K"
+  },
+  {
+    "title": "Member of Technical Staff, Product",
     "company": "clera",
     "location": "Munich",
-    "published": "2026-12-13T17:06:04.260000+00:00",
-    "url": "https://jobs.ashbyhq.com/Clera/608bb626-6c9b-4b37-b8f7-74e9a938da69",
+    "published": "2026-12-14T18:19:32.040000+00:00",
+    "url": "https://jobs.ashbyhq.com/Clera/46584015-7d54-4d10-a067-8cb856bf8791",
     "work_style": "Office",
+    "german_required": null,
+    "compensation": ""
+  },
+  {
+    "title": "Founding GTM & Operations",
+    "company": "clera",
+    "location": "Munich",
+    "published": "2026-12-14T18:18:39.830000+00:00",
+    "url": "https://jobs.ashbyhq.com/Clera/08003280-0301-4506-8305-1d5c4035cab2",
+    "work_style": "Office",
+    "german_required": null,
+    "compensation": ""
+  },
+  {
+    "title": "Performance Marketing Manager",
+    "company": "clera",
+    "location": "Berlin",
+    "published": "2026-12-14T17:20:50.449000+00:00",
+    "url": "https://jobs.ashbyhq.com/Clera/b79ca3c0-3f10-401c-b57c-3f5ae73e167f",
+    "work_style": "Office",
+    "german_required": null,
+    "compensation": "€50K – €70K"
+  },
+  {
+    "title": "Growth Consultant",
+    "company": "clera",
+    "location": "Berlin",
+    "published": "2026-12-14T17:20:05.132000+00:00",
+    "url": "https://jobs.ashbyhq.com/Clera/10da2ac2-7986-49b6-aa94-104864424c96",
+    "work_style": "Office",
+    "german_required": null,
+    "compensation": "€50K – €70K"
+  },
+  {
+    "title": "Growth Lead",
+    "company": "zelara.ai",
+    "location": "Berlin",
+    "published": "2026-12-14T10:20:03.566000+00:00",
+    "url": "https://jobs.ashbyhq.com/zelara.ai/9841c1bf-3e3e-407f-9f39-19c38ba11873",
+    "work_style": "Office",
+    "german_required": null,
+    "compensation": ""
+  },
+  {
+    "title": "Product Lead - Portfolio Midcore Games",
+    "company": "voodoo",
+    "location": "Berlin",
+    "published": "2026-12-14T08:52:40.828000+00:00",
+    "url": "https://jobs.ashbyhq.com/voodoo/120ea1df-94b1-4620-80c5-276a25846d42",
+    "work_style": "Remote",
     "german_required": null,
     "compensation": ""
   }
