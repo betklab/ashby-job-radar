@@ -1,38 +1,41 @@
-# Ashby Job Radar — Mon 21 Dec 2026
+# Ashby Job Radar — Tue 22 Dec 2026
 
-9 roles posted since the last email · newest first · 890 companies checked
+10 roles posted since the last email · newest first · 814 companies checked
 
-### [Marketing Technology Manager (w/m/d) ](https://jobs.ashbyhq.com/enpal/c3ef601a-5c59-48c3-b32a-60e864eb29bd) — Enpal
-📍 Berlin · Not stated · 💶 Salary not listed · posted 21 Dec
-🇩🇪 German required (ad is in German)
-
-### [Digital Marketing Manager (w/m/d) ](https://jobs.ashbyhq.com/enpal/e19f19f8-ef00-4426-bf97-0827feffa1ad) — Enpal
-📍 Berlin · Not stated · 💶 Salary not listed · posted 21 Dec
-🇩🇪 German required (ad is in German)
-
-### [Head of Product Quality & Compliance, Machinery (f/m/d)](https://jobs.ashbyhq.com/orbem/c57e2ddd-945c-45e8-9f8c-ce8564dda155) — Orbem
-📍 Munich · Hybrid · 💶 €100K – €110K • €80K – €120K Equity · posted 21 Dec
-
-### [Business Development Manager (m/w/d)](https://jobs.ashbyhq.com/iwoca.co.uk/4f04bc67-34d5-444f-99fd-bdbfdfe13623) — Iwoca.Co.Uk
-📍 Berlin / Frankfurt · Hybrid · 💶 €60K – €80K • Offers Bonus · posted 21 Dec
-🇩🇪 German required (ad is in German)
-
-### [Business Development Manager (m/f/d)](https://jobs.ashbyhq.com/iwoca.co.uk/493abdeb-b2c6-4905-9e21-0dd83286b0a7) — Iwoca.Co.Uk
-📍 Berlin / Frankfurt · Hybrid · 💶 €60K – €80K • Offers Bonus · posted 21 Dec
-🇩🇪 German required (ad is in German)
-
-### [Chief of Staff](https://jobs.ashbyhq.com/mercura/4a86bc36-32e3-4e25-a38e-1e9ae7fbfd1e) — Mercura
-📍 Munich · Office · 💶 Salary not listed · posted 20 Dec
+### [BDR | IT Partnerships | German Market](https://jobs.ashbyhq.com/lexroom/8155b231-5f1e-416f-9d54-ca633f7d0922) — Lexroom
+📍 Berlin · Hybrid · 💶 €55K – €75K • Offers Equity · posted 22 Dec
 🇩🇪 German required
 
-### [Founder Associate](https://jobs.ashbyhq.com/Clera/c66c37e2-3a5e-4fa7-896c-51a28c583c80) — Clera
-📍 Munich · Office · 💶 Salary not listed · posted 20 Dec
+### [BDR | Legal Partnerships | German Market](https://jobs.ashbyhq.com/lexroom/07efe102-90eb-46b8-944a-621ebd5ed640) — Lexroom
+📍 Berlin · Hybrid · 💶 €55K – €75K • Offers Equity · posted 22 Dec
+🇩🇪 German required
 
-### [Founding GTM](https://jobs.ashbyhq.com/Clera/7ef6c423-d7dc-46ff-bcaf-8e5c6e3d7197) — Clera
-📍 Munich · Office · 💶 $150K – $250K · posted 20 Dec
+### [Senior PR & Content Manager (Contractor)](https://jobs.ashbyhq.com/neuralconcept/735cb0b7-c9e9-4138-8ead-60375a70addc) — Neuralconcept
+📍 Munich · Hybrid · 💶 Salary not listed · posted 21 Dec
 
-### [Founders Associate](https://jobs.ashbyhq.com/Clera/bd75b3e9-f981-4ec5-af58-f7caad8675c9) — Clera
-📍 Berlin · Office · 💶 €65K – €75K · posted 20 Dec
+### [Performance Marketing Manager](https://jobs.ashbyhq.com/Clera/ec6c2119-2b30-4e27-af38-f3128f5cfbb5) — Clera
+📍 Berlin · Office · 💶 €50K – €70K · posted 21 Dec
+
+### [Growth Consultant](https://jobs.ashbyhq.com/Clera/8851f780-71e2-494a-8197-42d4478081b0) — Clera
+📍 Berlin · Office · 💶 €50K – €70K · posted 21 Dec
+
+### [Sales Development Representative / Business Development Representative](https://jobs.ashbyhq.com/Clera/024f1f80-3948-42a7-86e8-6df553ec9236) — Clera
+📍 Berlin · Office · 💶 €75K – €85K · posted 21 Dec
+🇩🇪 German required
+
+### [Product Marketing Manager | AI-native (d/f/m)](https://jobs.ashbyhq.com/luminovo/a94c768b-d07d-491f-a794-c37e05382322) — Luminovo
+📍 Munich · Remote · 💶 €66,600 – €75,900 • €3,330 – €5,693 Equity · posted 21 Dec
+
+### [Field Marketing Manager, Germany](https://jobs.ashbyhq.com/snowflake/326397e8-63fe-4b32-aba3-62b1a732b3c4) — Snowflake
+📍 Munich · Office · 💶 Salary not listed · posted 21 Dec
+🇩🇪 German required
+
+### [Senior Product Manager (all genders) - Core Parking Platform](https://jobs.ashbyhq.com/wemolo/44df4ba8-4ec7-475a-b0d0-6bb04208fa47) — Wemolo
+📍 Munich · Hybrid · 💶 Salary not listed · posted 21 Dec
+🇩🇪 German required (ad is in German)
+
+### [Senior People Operations Manager (f/m/x)](https://jobs.ashbyhq.com/lemon-markets/b259a7ab-1c71-4ca7-ad6e-5d76af3c1a95) — Lemon Markets
+📍 Berlin · Hybrid · 💶 Salary not listed · posted 21 Dec
 🇩🇪 German required
 
 ---
