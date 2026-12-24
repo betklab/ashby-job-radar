@@ -1,142 +1,72 @@
 [
   {
-    "title": "Product Marketing Manager (m/f/d)",
-    "company": "berlitz",
-    "location": "Berlin",
-    "published": "2026-12-23T10:39:05.563000+00:00",
-    "url": "https://jobs.ashbyhq.com/berlitz/3624a12c-452d-4c64-8086-5b0d59113d21",
-    "work_style": "Hybrid",
-    "german_required": null,
-    "compensation": ""
-  },
-  {
-    "title": "Marketing Manager - Campaigns & CRM (all genders)",
-    "company": "gotphoto",
-    "location": "Berlin",
-    "published": "2026-12-23T10:07:18.219000+00:00",
-    "url": "https://jobs.ashbyhq.com/GotPhoto/eba0ba56-67d7-4418-8888-f9302429d401",
-    "work_style": "Hybrid",
-    "german_required": "German required",
-    "compensation": ""
-  },
-  {
-    "title": "AFC & KYC Operations Specialist (f/m/x)",
-    "company": "lemon-markets",
-    "location": "Berlin",
-    "published": "2026-12-23T09:45:49.406000+00:00",
-    "url": "https://jobs.ashbyhq.com/lemon-markets/79fc27ae-5108-4aa9-80cd-b4081da5cf65",
-    "work_style": "Hybrid",
-    "german_required": "German required",
-    "compensation": ""
-  },
-  {
-    "title": "Founders Associate (Product)",
-    "company": "peec",
-    "location": "Berlin",
-    "published": "2026-12-23T09:07:24.055000+00:00",
-    "url": "https://jobs.ashbyhq.com/peec/73ff9f3b-879b-42e8-be4f-a0737d1200a7",
-    "work_style": "Office",
-    "german_required": null,
-    "compensation": "€60K – €80K • Offers Equity"
-  },
-  {
-    "title": "Chief of Staff (Product)",
-    "company": "peec",
-    "location": "Berlin",
-    "published": "2026-12-23T09:01:11.460000+00:00",
-    "url": "https://jobs.ashbyhq.com/peec/8d30d39e-7f59-4a59-8d85-41f0589fecba",
-    "work_style": "Office",
-    "german_required": null,
-    "compensation": "€80K – €110K • Offers Equity"
-  },
-  {
-    "title": "Talent Operations & Enablement Partner",
-    "company": "n8n",
-    "location": "Germany",
-    "published": "2026-12-23T08:15:01.417000+00:00",
-    "url": "https://jobs.ashbyhq.com/n8n/b220e418-7989-456b-a900-01bb9655992d",
-    "work_style": "Remote",
-    "german_required": null,
-    "compensation": "€69.6K – €120.1K • Offers Equity • Multiple Ranges"
-  },
-  {
-    "title": "Business Development Representative",
-    "company": "finto",
-    "location": "Munich",
-    "published": "2026-12-22T20:54:38.604000+00:00",
-    "url": "https://jobs.ashbyhq.com/finto/d76d5dfe-a590-436c-aa8b-e45247aa57c9",
-    "work_style": "Office",
-    "german_required": "German required",
-    "compensation": "€50K – €70K • Offers Equity • Offers Commission"
-  },
-  {
     "title": "Growth Manager",
-    "company": "clera",
+    "company": "cint",
     "location": "Berlin",
-    "published": "2026-12-22T17:18:15.049000+00:00",
-    "url": "https://jobs.ashbyhq.com/Clera/69295bd9-02be-4d21-b212-70a451e2bf08",
-    "work_style": "Office",
-    "german_required": "German required",
-    "compensation": "€50K – €70K"
+    "published": "2026-12-24T10:55:20.384000+00:00",
+    "url": "https://jobs.ashbyhq.com/Cint/fa9d55f7-6500-460e-a383-8b7a6203ec1d",
+    "work_style": "Not stated",
+    "german_required": null,
+    "compensation": ""
   },
   {
-    "title": "Member of Technical Staff, Product",
+    "title": "Finance Operations - Receivables Agent (f/m/x)",
+    "company": "tourlane",
+    "location": "Berlin",
+    "published": "2026-12-24T10:44:47.814000+00:00",
+    "url": "https://jobs.ashbyhq.com/tourlane/0b547bbd-5c69-4f66-aaea-7054a6522553",
+    "work_style": "Hybrid",
+    "german_required": null,
+    "compensation": ""
+  },
+  {
+    "title": "Product Manager API (f/m/d)",
+    "company": "immowelt",
+    "location": "Berlin",
+    "published": "2026-12-24T10:06:28.832000+00:00",
+    "url": "https://jobs.ashbyhq.com/immowelt/fb0c5ce8-9f27-487e-bb78-1d1ccb2034c8",
+    "work_style": "Hybrid",
+    "german_required": "German required",
+    "compensation": ""
+  },
+  {
+    "title": "Business Development Representative, SMB (German-speaking)",
     "company": "clera",
     "location": "Munich",
-    "published": "2026-12-22T17:16:10.441000+00:00",
-    "url": "https://jobs.ashbyhq.com/Clera/447157e8-533d-4666-a34d-9b1b2e7430c7",
+    "published": "2026-12-23T17:18:08.752000+00:00",
+    "url": "https://jobs.ashbyhq.com/Clera/6e4bff36-a2e0-4302-aa2d-c1afcba7cc86",
     "work_style": "Office",
     "german_required": null,
     "compensation": ""
   },
   {
-    "title": "Senior Product Manager",
-    "company": "pergolux",
-    "location": "Berlin",
-    "published": "2026-12-22T16:57:00.309000+00:00",
-    "url": "https://jobs.ashbyhq.com/pergolux/c21929d2-ae88-4b20-b96f-b3deeaea27fa",
+    "title": "Business Development Representative, Mid-Market (German-speaking)",
+    "company": "clera",
+    "location": "Munich",
+    "published": "2026-12-23T17:16:17.536000+00:00",
+    "url": "https://jobs.ashbyhq.com/Clera/ed4a5fde-ada9-4719-8000-663fb3f6e609",
     "work_style": "Office",
-    "german_required": null,
-    "compensation": ""
-  },
-  {
-    "title": "Senior RevOps Manager (f/m/d)",
-    "company": "upvest",
-    "location": "Berlin",
-    "published": "2026-12-22T14:31:46.126000+00:00",
-    "url": "https://jobs.ashbyhq.com/upvest/42a4eef5-62c6-4517-822d-90968d356d65",
-    "work_style": "Hybrid",
     "german_required": "German required",
     "compensation": ""
   },
   {
-    "title": "(Associate) RevOps Manager (f/m/d)",
-    "company": "upvest",
-    "location": "Berlin",
-    "published": "2026-12-22T14:27:56.837000+00:00",
-    "url": "https://jobs.ashbyhq.com/upvest/6eebcdd5-410b-47fc-9c81-282e2e3a0b57",
-    "work_style": "Hybrid",
-    "german_required": null,
-    "compensation": ""
-  },
-  {
-    "title": "Product Lead (Berlin)",
-    "company": "kombo",
-    "location": "Berlin",
-    "published": "2026-12-22T14:19:24.075000+00:00",
-    "url": "https://jobs.ashbyhq.com/Kombo/dd84ff2e-e781-4f39-b5ee-f4231a27764e",
+    "title": "Growth Strategist",
+    "company": "lio",
+    "location": "Munich",
+    "published": "2026-12-23T14:44:18.354000+00:00",
+    "url": "https://jobs.ashbyhq.com/lio/c20ccbd4-b34c-4a70-9504-cea9c7969c0f",
     "work_style": "Office",
     "german_required": null,
     "compensation": ""
   },
   {
-    "title": "Marketing Manager, Germany",
-    "company": "sierra",
-    "location": "Germany",
-    "published": "2026-12-22T13:25:52.119000+00:00",
-    "url": "https://jobs.ashbyhq.com/Sierra/77c6014f-52a0-4b56-8673-713dd3c99869",
+    "title": "Senior Product Manager: Agent Tools",
+    "company": "constructor",
+    "location": "Munich",
+    "published": "2026-12-23T13:14:13.915000+00:00",
+    "url": "https://jobs.ashbyhq.com/constructor/6e183993-f493-4183-8052-df1e216ac5ba",
     "work_style": "Remote",
-    "german_required": "German required",
+    "german_required": null,
     "compensation": ""
   }
 ]
