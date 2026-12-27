@@ -1,15 +1,13 @@
-# Ashby Job Radar — Sat 26 Dec 2026
+# Ashby Job Radar — Sun 27 Dec 2026
 
-3 roles posted since the last email · newest first · 785 companies checked
+2 roles posted since the last email · newest first · 817 companies checked
 
-### [Founders Associate, Customer Growth](https://jobs.ashbyhq.com/Clera/8c3769b3-bce3-41c1-b2fd-59297702d3b2) — Clera
-📍 Munich · Office · 💶 €48K – €65K · posted 25 Dec
+### [Special Projects (Business Development)](https://jobs.ashbyhq.com/Clera/a1dd165c-2b1d-4782-934d-95404e943071) — Clera
+📍 Munich · Office · 💶 €70K – €100K · posted 26 Dec
+🇩🇪 German required
 
-### [Growth Business Development Specialist](https://jobs.ashbyhq.com/Clera/295ef9bb-81f0-4a41-8982-e80171668a3f) — Clera
-📍 Berlin · Office · 💶 Salary not listed · posted 25 Dec
-
-### [Marketing Lead, Communications, Brand & Organic Growth](https://jobs.ashbyhq.com/Clera/86d4b854-5659-4b42-9534-e6078773f000) — Clera
-📍 Munich · Office · 💶 Salary not listed · posted 25 Dec
+### [Business Development Manager](https://jobs.ashbyhq.com/Clera/e2c19c13-e1b4-4aa4-bea7-f47f551be8e7) — Clera
+📍 Berlin · Office · 💶 €50K – €70K · posted 26 Dec
 🇩🇪 German required
 
 ---
