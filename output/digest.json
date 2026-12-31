@@ -1,32 +1,82 @@
 [
   {
-    "title": "Product Manager (m/w/d) – helloTESS!",
-    "company": "everfield",
-    "location": "Munich",
-    "published": "2026-12-30T08:55:34.814000+00:00",
-    "url": "https://jobs.ashbyhq.com/everfield/9a689edd-d39e-40ba-93b8-aca77dcbd043",
-    "work_style": "Hybrid",
-    "german_required": "German required (ad is in German)",
-    "compensation": ""
-  },
-  {
-    "title": "Lifecycle Marketing Manager",
+    "title": "Marketing Operations Manager",
     "company": "pleo",
     "location": "Berlin",
-    "published": "2026-12-29T15:36:09.124000+00:00",
-    "url": "https://jobs.ashbyhq.com/pleo/5beda9a3-0466-43e5-a201-883eaa3a28a9",
-    "work_style": "Not stated",
+    "published": "2026-12-31T11:41:33.633000+00:00",
+    "url": "https://jobs.ashbyhq.com/pleo/c79cde07-aace-4b77-a704-247e541b721a",
+    "work_style": "Hybrid",
     "german_required": null,
     "compensation": ""
   },
   {
-    "title": "Talent Partner (GTM)",
+    "title": "Financial Operations Team Lead (f/m/x)",
+    "company": "tourlane",
+    "location": "Berlin",
+    "published": "2026-12-31T11:23:21.776000+00:00",
+    "url": "https://jobs.ashbyhq.com/tourlane/9299f6da-ee70-4d54-abb1-20fa33966b53",
+    "work_style": "Hybrid",
+    "german_required": null,
+    "compensation": ""
+  },
+  {
+    "title": "Growth Manager",
+    "company": "clera",
+    "location": "Berlin",
+    "published": "2026-12-30T17:25:02.763000+00:00",
+    "url": "https://jobs.ashbyhq.com/Clera/680e987f-7aef-41c3-a038-40dac33afebe",
+    "work_style": "Office",
+    "german_required": "German required",
+    "compensation": "€50K – €70K"
+  },
+  {
+    "title": "Member of Technical Staff, Product",
+    "company": "clera",
+    "location": "Munich",
+    "published": "2026-12-30T17:24:06.512000+00:00",
+    "url": "https://jobs.ashbyhq.com/Clera/89f32e54-f16c-45c5-b8db-3da5b2ea75b1",
+    "work_style": "Office",
+    "german_required": null,
+    "compensation": ""
+  },
+  {
+    "title": "Performance Marketing Manager",
+    "company": "clera",
+    "location": "Berlin",
+    "published": "2026-12-30T17:12:54.276000+00:00",
+    "url": "https://jobs.ashbyhq.com/Clera/f69e1838-cb8b-4f06-b0e5-5f0df2a5c4a6",
+    "work_style": "Office",
+    "german_required": null,
+    "compensation": "€50K – €70K"
+  },
+  {
+    "title": "Growth Consultant",
+    "company": "clera",
+    "location": "Berlin",
+    "published": "2026-12-30T17:12:05.543000+00:00",
+    "url": "https://jobs.ashbyhq.com/Clera/708c8d6b-472b-4a0d-9189-9d08f58d1520",
+    "work_style": "Office",
+    "german_required": null,
+    "compensation": "€50K – €70K"
+  },
+  {
+    "title": "Product Support Specialist (Talent Pool)",
     "company": "secfix",
     "location": "Munich",
-    "published": "2026-12-29T14:17:19.406000+00:00",
-    "url": "https://jobs.ashbyhq.com/secfix/d0f98ec3-36ec-49ba-905b-4afee5d33912",
+    "published": "2026-12-30T17:05:53.248000+00:00",
+    "url": "https://jobs.ashbyhq.com/secfix/612d98d6-17c6-4112-a125-9f20bd1f2230",
     "work_style": "Remote",
     "german_required": null,
+    "compensation": ""
+  },
+  {
+    "title": "Head of Product Management (f/m/x) - German-speaking",
+    "company": "patronus",
+    "location": "Berlin",
+    "published": "2026-12-30T14:08:26.997000+00:00",
+    "url": "https://jobs.ashbyhq.com/patronus/c5086f36-7cd5-4429-bd3b-b8ced58b2724",
+    "work_style": "Hybrid",
+    "german_required": "German required",
     "compensation": ""
   }
 ]
